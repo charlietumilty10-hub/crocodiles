@@ -51,7 +51,17 @@ blockquote {
     text-indent: -0.6rem;
     margin: 4rem 0 2rem 0;
     } 
-    
+hr {    
+    margin: 5rem 0 2rem 0;
+}
+
+.gridimage {
+    display: grid;
+    column-gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    margin: 2rem 0;
+}
+
 /*-- navigation --*/
 
 .responsivenav {
@@ -138,8 +148,7 @@ footer {
    padding: 3rem 0;
 } 
 footer a {
-    color: #fbd681;
-}
+    color: #fbd681;}
 footer a:hover {
     color: #f7f7f7;
 }
